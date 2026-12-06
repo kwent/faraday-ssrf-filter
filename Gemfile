@@ -7,7 +7,7 @@ gemspec
 group :test do
   gem 'faraday-follow_redirects', '~> 0.3'
   gem 'rspec', '~> 3.0'
-  gem 'webmock', '~> 3.0'
+  gem 'webmock', '~> 4.0'
 end
 
 group :development do
